@@ -1,0 +1,1244 @@
+C:\Users\nhann\OneDrive\Documents\Android\C#\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\SqlServerTypes\x64\msvcr120.dll
+C:\Users\nhann\OneDrive\Documents\Android\C#\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\SqlServerTypes\x64\SqlServerSpatial140.dll
+C:\Users\nhann\OneDrive\Documents\Android\C#\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\SqlServerTypes\x86\msvcr120.dll
+C:\Users\nhann\OneDrive\Documents\Android\C#\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\SqlServerTypes\x86\SqlServerSpatial140.dll
+C:\Users\nhann\OneDrive\Documents\Android\C#\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\PBL3_QuanLyQuanCafe.exe.config
+C:\Users\nhann\OneDrive\Documents\Android\C#\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\PBL3_QuanLyQuanCafe.exe
+C:\Users\nhann\OneDrive\Documents\Android\C#\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\PBL3_QuanLyQuanCafe.pdb
+C:\Users\nhann\OneDrive\Documents\Android\C#\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\FontAwesome.Sharp.dll
+C:\Users\nhann\OneDrive\Documents\Android\C#\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\Microsoft.ReportViewer.Common.dll
+C:\Users\nhann\OneDrive\Documents\Android\C#\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\Microsoft.ReportViewer.DataVisualization.dll
+C:\Users\nhann\OneDrive\Documents\Android\C#\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\Microsoft.ReportViewer.Design.dll
+C:\Users\nhann\OneDrive\Documents\Android\C#\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\Microsoft.ReportViewer.ProcessingObjectModel.dll
+C:\Users\nhann\OneDrive\Documents\Android\C#\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\Microsoft.ReportViewer.WebDesign.dll
+C:\Users\nhann\OneDrive\Documents\Android\C#\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\Microsoft.ReportViewer.WebForms.dll
+C:\Users\nhann\OneDrive\Documents\Android\C#\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\Microsoft.ReportViewer.WinForms.dll
+C:\Users\nhann\OneDrive\Documents\Android\C#\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\Microsoft.SqlServer.Types.dll
+C:\Users\nhann\OneDrive\Documents\Android\C#\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\EnvDTE.dll
+C:\Users\nhann\OneDrive\Documents\Android\C#\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\de\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\nhann\OneDrive\Documents\Android\C#\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\es\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\nhann\OneDrive\Documents\Android\C#\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\fr\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\nhann\OneDrive\Documents\Android\C#\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\it\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\nhann\OneDrive\Documents\Android\C#\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\ja\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\nhann\OneDrive\Documents\Android\C#\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\ko\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\nhann\OneDrive\Documents\Android\C#\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\pt\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\nhann\OneDrive\Documents\Android\C#\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\ru\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\nhann\OneDrive\Documents\Android\C#\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\zh-CHS\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\nhann\OneDrive\Documents\Android\C#\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\zh-CHT\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\nhann\OneDrive\Documents\Android\C#\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\de\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\nhann\OneDrive\Documents\Android\C#\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\es\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\nhann\OneDrive\Documents\Android\C#\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\fr\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\nhann\OneDrive\Documents\Android\C#\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\it\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\nhann\OneDrive\Documents\Android\C#\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\ja\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\nhann\OneDrive\Documents\Android\C#\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\ko\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\nhann\OneDrive\Documents\Android\C#\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\pt\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\nhann\OneDrive\Documents\Android\C#\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\ru\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\nhann\OneDrive\Documents\Android\C#\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\zh-CHS\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\nhann\OneDrive\Documents\Android\C#\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\zh-CHT\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\nhann\OneDrive\Documents\Android\C#\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\de\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\nhann\OneDrive\Documents\Android\C#\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\es\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\nhann\OneDrive\Documents\Android\C#\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\fr\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\nhann\OneDrive\Documents\Android\C#\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\it\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\nhann\OneDrive\Documents\Android\C#\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\ja\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\nhann\OneDrive\Documents\Android\C#\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\ko\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\nhann\OneDrive\Documents\Android\C#\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\pt\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\nhann\OneDrive\Documents\Android\C#\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\ru\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\nhann\OneDrive\Documents\Android\C#\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\zh-CHS\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\nhann\OneDrive\Documents\Android\C#\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\zh-CHT\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\nhann\OneDrive\Documents\Android\C#\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\de\Microsoft.ReportViewer.WebDesign.resources.dll
+C:\Users\nhann\OneDrive\Documents\Android\C#\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\es\Microsoft.ReportViewer.WebDesign.resources.dll
+C:\Users\nhann\OneDrive\Documents\Android\C#\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\fr\Microsoft.ReportViewer.WebDesign.resources.dll
+C:\Users\nhann\OneDrive\Documents\Android\C#\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\it\Microsoft.ReportViewer.WebDesign.resources.dll
+C:\Users\nhann\OneDrive\Documents\Android\C#\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\ja\Microsoft.ReportViewer.WebDesign.resources.dll
+C:\Users\nhann\OneDrive\Documents\Android\C#\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\ko\Microsoft.ReportViewer.WebDesign.resources.dll
+C:\Users\nhann\OneDrive\Documents\Android\C#\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\pt\Microsoft.ReportViewer.WebDesign.resources.dll
+C:\Users\nhann\OneDrive\Documents\Android\C#\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\ru\Microsoft.ReportViewer.WebDesign.resources.dll
+C:\Users\nhann\OneDrive\Documents\Android\C#\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\zh-CHS\Microsoft.ReportViewer.WebDesign.resources.dll
+C:\Users\nhann\OneDrive\Documents\Android\C#\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\zh-CHT\Microsoft.ReportViewer.WebDesign.resources.dll
+C:\Users\nhann\OneDrive\Documents\Android\C#\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\de\Microsoft.ReportViewer.WebForms.resources.dll
+C:\Users\nhann\OneDrive\Documents\Android\C#\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\es\Microsoft.ReportViewer.WebForms.resources.dll
+C:\Users\nhann\OneDrive\Documents\Android\C#\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\fr\Microsoft.ReportViewer.WebForms.resources.dll
+C:\Users\nhann\OneDrive\Documents\Android\C#\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\it\Microsoft.ReportViewer.WebForms.resources.dll
+C:\Users\nhann\OneDrive\Documents\Android\C#\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\ja\Microsoft.ReportViewer.WebForms.resources.dll
+C:\Users\nhann\OneDrive\Documents\Android\C#\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\ko\Microsoft.ReportViewer.WebForms.resources.dll
+C:\Users\nhann\OneDrive\Documents\Android\C#\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\pt\Microsoft.ReportViewer.WebForms.resources.dll
+C:\Users\nhann\OneDrive\Documents\Android\C#\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\ru\Microsoft.ReportViewer.WebForms.resources.dll
+C:\Users\nhann\OneDrive\Documents\Android\C#\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\zh-CHS\Microsoft.ReportViewer.WebForms.resources.dll
+C:\Users\nhann\OneDrive\Documents\Android\C#\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\zh-CHT\Microsoft.ReportViewer.WebForms.resources.dll
+C:\Users\nhann\OneDrive\Documents\Android\C#\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\de\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\nhann\OneDrive\Documents\Android\C#\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\es\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\nhann\OneDrive\Documents\Android\C#\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\fr\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\nhann\OneDrive\Documents\Android\C#\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\it\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\nhann\OneDrive\Documents\Android\C#\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\ja\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\nhann\OneDrive\Documents\Android\C#\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\ko\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\nhann\OneDrive\Documents\Android\C#\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\pt\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\nhann\OneDrive\Documents\Android\C#\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\ru\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\nhann\OneDrive\Documents\Android\C#\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\zh-CHS\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\nhann\OneDrive\Documents\Android\C#\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\zh-CHT\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\nhann\OneDrive\Documents\Android\C#\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PhanMem.csproj.AssemblyReference.cache
+C:\Users\nhann\OneDrive\Documents\Android\C#\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.BillForm.resources
+C:\Users\nhann\OneDrive\Documents\Android\C#\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.ChartForm.resources
+C:\Users\nhann\OneDrive\Documents\Android\C#\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.fBan.resources
+C:\Users\nhann\OneDrive\Documents\Android\C#\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.fBanHang.resources
+C:\Users\nhann\OneDrive\Documents\Android\C#\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.fCapNhatBan.resources
+C:\Users\nhann\OneDrive\Documents\Android\C#\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.fCapNhatDanhMuc.resources
+C:\Users\nhann\OneDrive\Documents\Android\C#\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.fDanhMuc.resources
+C:\Users\nhann\OneDrive\Documents\Android\C#\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.fDoiMK.resources
+C:\Users\nhann\OneDrive\Documents\Android\C#\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.fLogin.resources
+C:\Users\nhann\OneDrive\Documents\Android\C#\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.fMain.resources
+C:\Users\nhann\OneDrive\Documents\Android\C#\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.fNhanVien.resources
+C:\Users\nhann\OneDrive\Documents\Android\C#\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.fSanPham.resources
+C:\Users\nhann\OneDrive\Documents\Android\C#\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.fThemBan.resources
+C:\Users\nhann\OneDrive\Documents\Android\C#\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.fThemDanhMuc.resources
+C:\Users\nhann\OneDrive\Documents\Android\C#\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.fThemNhanVien.resources
+C:\Users\nhann\OneDrive\Documents\Android\C#\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.fThemSanPham.resources
+C:\Users\nhann\OneDrive\Documents\Android\C#\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.FCapNhatSanPham.resources
+C:\Users\nhann\OneDrive\Documents\Android\C#\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.Properties.Resources.resources
+C:\Users\nhann\OneDrive\Documents\Android\C#\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.receipt.resources
+C:\Users\nhann\OneDrive\Documents\Android\C#\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.SalaryForm.resources
+C:\Users\nhann\OneDrive\Documents\Android\C#\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.settlePayment.resources
+C:\Users\nhann\OneDrive\Documents\Android\C#\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PhanMem.csproj.GenerateResource.cache
+C:\Users\nhann\OneDrive\Documents\Android\C#\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PhanMem.csproj.CoreCompileInputs.cache
+C:\Users\nhann\OneDrive\Documents\Android\C#\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PhanMem.csproj.CopyComplete
+C:\Users\nhann\OneDrive\Documents\Android\C#\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.exe
+C:\Users\nhann\OneDrive\Documents\Android\C#\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.pdb
+D:\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\SqlServerTypes\x64\msvcr120.dll
+D:\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\SqlServerTypes\x64\SqlServerSpatial140.dll
+D:\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\SqlServerTypes\x86\msvcr120.dll
+D:\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\SqlServerTypes\x86\SqlServerSpatial140.dll
+D:\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\PBL3_QuanLyQuanCafe.exe.config
+D:\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\PBL3_QuanLyQuanCafe.exe
+D:\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\PBL3_QuanLyQuanCafe.pdb
+D:\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\FontAwesome.Sharp.dll
+D:\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\Microsoft.ReportViewer.Common.dll
+D:\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\Microsoft.ReportViewer.DataVisualization.dll
+D:\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\Microsoft.ReportViewer.Design.dll
+D:\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\Microsoft.ReportViewer.ProcessingObjectModel.dll
+D:\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\Microsoft.ReportViewer.WebDesign.dll
+D:\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\Microsoft.ReportViewer.WebForms.dll
+D:\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\Microsoft.ReportViewer.WinForms.dll
+D:\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\Microsoft.SqlServer.Types.dll
+D:\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\EnvDTE.dll
+D:\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\stdole.dll
+D:\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\Microsoft.MSXML.dll
+D:\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\de\Microsoft.ReportViewer.Common.resources.dll
+D:\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\es\Microsoft.ReportViewer.Common.resources.dll
+D:\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\fr\Microsoft.ReportViewer.Common.resources.dll
+D:\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\it\Microsoft.ReportViewer.Common.resources.dll
+D:\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\ja\Microsoft.ReportViewer.Common.resources.dll
+D:\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\ko\Microsoft.ReportViewer.Common.resources.dll
+D:\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\pt\Microsoft.ReportViewer.Common.resources.dll
+D:\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\ru\Microsoft.ReportViewer.Common.resources.dll
+D:\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\zh-CHS\Microsoft.ReportViewer.Common.resources.dll
+D:\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\zh-CHT\Microsoft.ReportViewer.Common.resources.dll
+D:\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\de\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\es\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\fr\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\it\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\ja\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\ko\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\pt\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\ru\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\zh-CHS\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\zh-CHT\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\de\Microsoft.ReportViewer.Design.resources.dll
+D:\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\es\Microsoft.ReportViewer.Design.resources.dll
+D:\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\fr\Microsoft.ReportViewer.Design.resources.dll
+D:\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\it\Microsoft.ReportViewer.Design.resources.dll
+D:\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\ja\Microsoft.ReportViewer.Design.resources.dll
+D:\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\ko\Microsoft.ReportViewer.Design.resources.dll
+D:\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\pt\Microsoft.ReportViewer.Design.resources.dll
+D:\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\ru\Microsoft.ReportViewer.Design.resources.dll
+D:\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\zh-CHS\Microsoft.ReportViewer.Design.resources.dll
+D:\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\zh-CHT\Microsoft.ReportViewer.Design.resources.dll
+D:\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\de\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\es\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\fr\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\it\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\ja\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\ko\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\pt\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\ru\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\zh-CHS\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\zh-CHT\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\de\Microsoft.ReportViewer.WebForms.resources.dll
+D:\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\es\Microsoft.ReportViewer.WebForms.resources.dll
+D:\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\fr\Microsoft.ReportViewer.WebForms.resources.dll
+D:\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\it\Microsoft.ReportViewer.WebForms.resources.dll
+D:\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\ja\Microsoft.ReportViewer.WebForms.resources.dll
+D:\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\ko\Microsoft.ReportViewer.WebForms.resources.dll
+D:\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\pt\Microsoft.ReportViewer.WebForms.resources.dll
+D:\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\ru\Microsoft.ReportViewer.WebForms.resources.dll
+D:\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\zh-CHS\Microsoft.ReportViewer.WebForms.resources.dll
+D:\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\zh-CHT\Microsoft.ReportViewer.WebForms.resources.dll
+D:\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\de\Microsoft.ReportViewer.WinForms.resources.dll
+D:\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\es\Microsoft.ReportViewer.WinForms.resources.dll
+D:\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\fr\Microsoft.ReportViewer.WinForms.resources.dll
+D:\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\it\Microsoft.ReportViewer.WinForms.resources.dll
+D:\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\ja\Microsoft.ReportViewer.WinForms.resources.dll
+D:\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\ko\Microsoft.ReportViewer.WinForms.resources.dll
+D:\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\pt\Microsoft.ReportViewer.WinForms.resources.dll
+D:\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\ru\Microsoft.ReportViewer.WinForms.resources.dll
+D:\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\zh-CHS\Microsoft.ReportViewer.WinForms.resources.dll
+D:\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\zh-CHT\Microsoft.ReportViewer.WinForms.resources.dll
+D:\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PhanMem.csproj.AssemblyReference.cache
+D:\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.BillForm.resources
+D:\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.ChartForm.resources
+D:\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.fBan.resources
+D:\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.fBanHang.resources
+D:\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.fCapNhatBan.resources
+D:\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.fCapNhatDanhMuc.resources
+D:\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.fDanhMuc.resources
+D:\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.fDoiMK.resources
+D:\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.fLogin.resources
+D:\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.fMain.resources
+D:\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.fNhanVien.resources
+D:\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.fSanPham.resources
+D:\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.fThemBan.resources
+D:\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.fThemDanhMuc.resources
+D:\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.fThemNhanVien.resources
+D:\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.fThemSanPham.resources
+D:\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.FCapNhatSanPham.resources
+D:\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.Properties.Resources.resources
+D:\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.receipt.resources
+D:\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.SalaryForm.resources
+D:\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.settlePayment.resources
+D:\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PhanMem.csproj.GenerateResource.cache
+D:\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PhanMem.csproj.CoreCompileInputs.cache
+D:\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.exe
+D:\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.pdb
+D:\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\AxShockwaveFlashObjects.dll
+D:\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+D:\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\CrystalDecisions.ReportSource.dll
+D:\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\CrystalDecisions.Shared.dll
+D:\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\CrystalDecisions.Windows.Forms.dll
+D:\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\ShockwaveFlashObjects.dll
+D:\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+D:\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\Microsoft.VisualStudio.Shell.Interop.dll
+D:\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\Microsoft.VisualStudio.Shell.Interop.8.0.dll
+D:\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\Microsoft.VisualStudio.OLE.Interop.dll
+D:\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\Microsoft.VisualStudio.TextManager.Interop.dll
+D:\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\Microsoft.VisualStudio.TextManager.Interop.8.0.dll
+D:\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PhanMem.csproj.CopyComplete
+D:\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.fKhachHang.resources
+D:\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.BC.fInBaoCao.resources
+D:\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.fTroGiup.resources
+D:\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.FormReportDoUong.resources
+D:\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\log4net.dll
+D:\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\log4net.xml
+D:\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.FormReportDoanhThu.resources
+D:\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.FormReportHoaDon.resources
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\SqlServerTypes\x64\msvcr120.dll
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\SqlServerTypes\x64\SqlServerSpatial140.dll
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\SqlServerTypes\x86\msvcr120.dll
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\SqlServerTypes\x86\SqlServerSpatial140.dll
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\PBL3_QuanLyQuanCafe.exe.config
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\PBL3_QuanLyQuanCafe.exe
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\PBL3_QuanLyQuanCafe.pdb
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\CrystalDecisions.Shared.dll
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\FontAwesome.Sharp.dll
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\log4net.dll
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\Microsoft.ReportViewer.Common.dll
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\Microsoft.ReportViewer.DataVisualization.dll
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\Microsoft.ReportViewer.Design.dll
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\Microsoft.ReportViewer.ProcessingObjectModel.dll
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\Microsoft.ReportViewer.WebDesign.dll
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\Microsoft.ReportViewer.WebForms.dll
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\Microsoft.ReportViewer.WinForms.dll
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\Microsoft.SqlServer.Types.dll
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\ShockwaveFlashObjects.dll
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\EnvDTE.dll
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\stdole.dll
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\log4net.xml
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\EnvDTE.xml
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\cs\CrystalDecisions.CrystalReports.Engine.resources.dll
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\da\CrystalDecisions.CrystalReports.Engine.resources.dll
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\de\CrystalDecisions.CrystalReports.Engine.resources.dll
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\en\CrystalDecisions.CrystalReports.Engine.resources.dll
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\es\CrystalDecisions.CrystalReports.Engine.resources.dll
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\fi\CrystalDecisions.CrystalReports.Engine.resources.dll
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\fr\CrystalDecisions.CrystalReports.Engine.resources.dll
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\hu\CrystalDecisions.CrystalReports.Engine.resources.dll
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\it\CrystalDecisions.CrystalReports.Engine.resources.dll
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\ja\CrystalDecisions.CrystalReports.Engine.resources.dll
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\ko\CrystalDecisions.CrystalReports.Engine.resources.dll
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\nb-NO\CrystalDecisions.CrystalReports.Engine.resources.dll
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\nl\CrystalDecisions.CrystalReports.Engine.resources.dll
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\pl\CrystalDecisions.CrystalReports.Engine.resources.dll
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\pt\CrystalDecisions.CrystalReports.Engine.resources.dll
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\ru\CrystalDecisions.CrystalReports.Engine.resources.dll
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\sk\CrystalDecisions.CrystalReports.Engine.resources.dll
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\sv\CrystalDecisions.CrystalReports.Engine.resources.dll
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\th\CrystalDecisions.CrystalReports.Engine.resources.dll
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\tr\CrystalDecisions.CrystalReports.Engine.resources.dll
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\zh-CHS\CrystalDecisions.CrystalReports.Engine.resources.dll
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\zh-CHT\CrystalDecisions.CrystalReports.Engine.resources.dll
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\cs\CrystalDecisions.Shared.resources.dll
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\da\CrystalDecisions.Shared.resources.dll
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\de\CrystalDecisions.Shared.resources.dll
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\en\CrystalDecisions.Shared.resources.dll
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\es\CrystalDecisions.Shared.resources.dll
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\fi\CrystalDecisions.Shared.resources.dll
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\fr\CrystalDecisions.Shared.resources.dll
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\hu\CrystalDecisions.Shared.resources.dll
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\it\CrystalDecisions.Shared.resources.dll
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\ja\CrystalDecisions.Shared.resources.dll
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\ko\CrystalDecisions.Shared.resources.dll
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\nb-NO\CrystalDecisions.Shared.resources.dll
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\nl\CrystalDecisions.Shared.resources.dll
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\pl\CrystalDecisions.Shared.resources.dll
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\pt\CrystalDecisions.Shared.resources.dll
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\ru\CrystalDecisions.Shared.resources.dll
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\sk\CrystalDecisions.Shared.resources.dll
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\sv\CrystalDecisions.Shared.resources.dll
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\th\CrystalDecisions.Shared.resources.dll
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\tr\CrystalDecisions.Shared.resources.dll
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\zh-CHS\CrystalDecisions.Shared.resources.dll
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\zh-CHT\CrystalDecisions.Shared.resources.dll
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\de\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\es\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\fr\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\it\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\ja\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\ko\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\pt\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\ru\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\zh-CHS\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\zh-CHT\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\de\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\es\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\fr\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\it\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\ja\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\ko\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\pt\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\ru\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\zh-CHS\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\zh-CHT\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\de\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\es\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\fr\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\it\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\ja\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\ko\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\pt\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\ru\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\zh-CHS\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\zh-CHT\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\de\Microsoft.ReportViewer.WebDesign.resources.dll
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\es\Microsoft.ReportViewer.WebDesign.resources.dll
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\fr\Microsoft.ReportViewer.WebDesign.resources.dll
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\it\Microsoft.ReportViewer.WebDesign.resources.dll
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\ja\Microsoft.ReportViewer.WebDesign.resources.dll
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\ko\Microsoft.ReportViewer.WebDesign.resources.dll
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\pt\Microsoft.ReportViewer.WebDesign.resources.dll
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\ru\Microsoft.ReportViewer.WebDesign.resources.dll
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\zh-CHS\Microsoft.ReportViewer.WebDesign.resources.dll
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\zh-CHT\Microsoft.ReportViewer.WebDesign.resources.dll
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\de\Microsoft.ReportViewer.WebForms.resources.dll
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\es\Microsoft.ReportViewer.WebForms.resources.dll
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\fr\Microsoft.ReportViewer.WebForms.resources.dll
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\it\Microsoft.ReportViewer.WebForms.resources.dll
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\ja\Microsoft.ReportViewer.WebForms.resources.dll
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\ko\Microsoft.ReportViewer.WebForms.resources.dll
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\pt\Microsoft.ReportViewer.WebForms.resources.dll
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\ru\Microsoft.ReportViewer.WebForms.resources.dll
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\zh-CHS\Microsoft.ReportViewer.WebForms.resources.dll
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\zh-CHT\Microsoft.ReportViewer.WebForms.resources.dll
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\de\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\es\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\fr\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\it\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\ja\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\ko\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\pt\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\ru\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\zh-CHS\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\zh-CHT\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PhanMem.csproj.AssemblyReference.cache
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.BC.fInBaoCao.resources
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.BillForm.resources
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.ChartForm.resources
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.fBan.resources
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.fBanHang.resources
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.fCapNhatBan.resources
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.fCapNhatDanhMuc.resources
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.fDanhMuc.resources
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.fDoiMK.resources
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.fKhachHang.resources
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.fLogin.resources
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.fMain.resources
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.fNhanVien.resources
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.FormReportDoanhThu.resources
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.FormReportDoUong.resources
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.FormReportHoaDon.resources
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.fSanPham.resources
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.fThemBan.resources
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.fThemDanhMuc.resources
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.fThemNhanVien.resources
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.fThemSanPham.resources
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.FCapNhatSanPham.resources
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.fTroGiup.resources
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.Properties.Resources.resources
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.receipt.resources
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.SalaryForm.resources
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.settlePayment.resources
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PhanMem.csproj.GenerateResource.cache
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PhanMem.csproj.CoreCompileInputs.cache
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PhanMem.csproj.CopyComplete
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.exe
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.pdb
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\PBL3_QuanLyQuanCafe.exe.manifest
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\PBL3_QuanLyQuanCafe.application
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.TrustInfo.xml
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.exe.manifest
+C:\Users\cahoi\Downloads\PBL3-coffee-management-vrjvwe\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.application
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\SqlServerTypes\x64\msvcr120.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\SqlServerTypes\x64\SqlServerSpatial140.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\SqlServerTypes\x86\msvcr120.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\SqlServerTypes\x86\SqlServerSpatial140.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\PBL3_QuanLyQuanCafe.exe.config
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\PBL3_QuanLyQuanCafe.exe.manifest
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\PBL3_QuanLyQuanCafe.application
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\PBL3_QuanLyQuanCafe.exe
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\PBL3_QuanLyQuanCafe.pdb
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\CrystalDecisions.Shared.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\FontAwesome.Sharp.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\log4net.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\Microsoft.ReportViewer.Common.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\Microsoft.ReportViewer.DataVisualization.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\Microsoft.ReportViewer.Design.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\Microsoft.ReportViewer.ProcessingObjectModel.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\Microsoft.ReportViewer.WebDesign.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\Microsoft.ReportViewer.WebForms.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\Microsoft.ReportViewer.WinForms.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\Microsoft.SqlServer.Types.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\ShockwaveFlashObjects.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\EnvDTE.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\stdole.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\log4net.xml
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\EnvDTE.xml
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\cs\CrystalDecisions.CrystalReports.Engine.resources.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\da\CrystalDecisions.CrystalReports.Engine.resources.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\de\CrystalDecisions.CrystalReports.Engine.resources.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\en\CrystalDecisions.CrystalReports.Engine.resources.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\es\CrystalDecisions.CrystalReports.Engine.resources.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\fi\CrystalDecisions.CrystalReports.Engine.resources.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\fr\CrystalDecisions.CrystalReports.Engine.resources.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\hu\CrystalDecisions.CrystalReports.Engine.resources.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\it\CrystalDecisions.CrystalReports.Engine.resources.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\ja\CrystalDecisions.CrystalReports.Engine.resources.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\ko\CrystalDecisions.CrystalReports.Engine.resources.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\nb-NO\CrystalDecisions.CrystalReports.Engine.resources.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\nl\CrystalDecisions.CrystalReports.Engine.resources.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\pl\CrystalDecisions.CrystalReports.Engine.resources.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\pt\CrystalDecisions.CrystalReports.Engine.resources.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\ru\CrystalDecisions.CrystalReports.Engine.resources.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\sk\CrystalDecisions.CrystalReports.Engine.resources.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\sv\CrystalDecisions.CrystalReports.Engine.resources.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\th\CrystalDecisions.CrystalReports.Engine.resources.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\tr\CrystalDecisions.CrystalReports.Engine.resources.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\zh-CHS\CrystalDecisions.CrystalReports.Engine.resources.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\zh-CHT\CrystalDecisions.CrystalReports.Engine.resources.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\cs\CrystalDecisions.Shared.resources.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\da\CrystalDecisions.Shared.resources.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\de\CrystalDecisions.Shared.resources.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\en\CrystalDecisions.Shared.resources.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\es\CrystalDecisions.Shared.resources.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\fi\CrystalDecisions.Shared.resources.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\fr\CrystalDecisions.Shared.resources.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\hu\CrystalDecisions.Shared.resources.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\it\CrystalDecisions.Shared.resources.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\ja\CrystalDecisions.Shared.resources.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\ko\CrystalDecisions.Shared.resources.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\nb-NO\CrystalDecisions.Shared.resources.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\nl\CrystalDecisions.Shared.resources.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\pl\CrystalDecisions.Shared.resources.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\pt\CrystalDecisions.Shared.resources.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\ru\CrystalDecisions.Shared.resources.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\sk\CrystalDecisions.Shared.resources.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\sv\CrystalDecisions.Shared.resources.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\th\CrystalDecisions.Shared.resources.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\tr\CrystalDecisions.Shared.resources.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\zh-CHS\CrystalDecisions.Shared.resources.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\zh-CHT\CrystalDecisions.Shared.resources.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\de\Microsoft.ReportViewer.Common.resources.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\es\Microsoft.ReportViewer.Common.resources.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\fr\Microsoft.ReportViewer.Common.resources.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\it\Microsoft.ReportViewer.Common.resources.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\ja\Microsoft.ReportViewer.Common.resources.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\ko\Microsoft.ReportViewer.Common.resources.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\pt\Microsoft.ReportViewer.Common.resources.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\ru\Microsoft.ReportViewer.Common.resources.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\zh-CHS\Microsoft.ReportViewer.Common.resources.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\zh-CHT\Microsoft.ReportViewer.Common.resources.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\de\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\es\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\fr\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\it\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\ja\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\ko\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\pt\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\ru\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\zh-CHS\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\zh-CHT\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\de\Microsoft.ReportViewer.Design.resources.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\es\Microsoft.ReportViewer.Design.resources.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\fr\Microsoft.ReportViewer.Design.resources.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\it\Microsoft.ReportViewer.Design.resources.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\ja\Microsoft.ReportViewer.Design.resources.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\ko\Microsoft.ReportViewer.Design.resources.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\pt\Microsoft.ReportViewer.Design.resources.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\ru\Microsoft.ReportViewer.Design.resources.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\zh-CHS\Microsoft.ReportViewer.Design.resources.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\zh-CHT\Microsoft.ReportViewer.Design.resources.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\de\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\es\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\fr\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\it\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\ja\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\ko\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\pt\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\ru\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\zh-CHS\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\zh-CHT\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\de\Microsoft.ReportViewer.WebForms.resources.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\es\Microsoft.ReportViewer.WebForms.resources.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\fr\Microsoft.ReportViewer.WebForms.resources.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\it\Microsoft.ReportViewer.WebForms.resources.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\ja\Microsoft.ReportViewer.WebForms.resources.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\ko\Microsoft.ReportViewer.WebForms.resources.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\pt\Microsoft.ReportViewer.WebForms.resources.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\ru\Microsoft.ReportViewer.WebForms.resources.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\zh-CHS\Microsoft.ReportViewer.WebForms.resources.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\zh-CHT\Microsoft.ReportViewer.WebForms.resources.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\de\Microsoft.ReportViewer.WinForms.resources.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\es\Microsoft.ReportViewer.WinForms.resources.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\fr\Microsoft.ReportViewer.WinForms.resources.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\it\Microsoft.ReportViewer.WinForms.resources.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\ja\Microsoft.ReportViewer.WinForms.resources.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\ko\Microsoft.ReportViewer.WinForms.resources.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\pt\Microsoft.ReportViewer.WinForms.resources.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\ru\Microsoft.ReportViewer.WinForms.resources.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\zh-CHS\Microsoft.ReportViewer.WinForms.resources.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\zh-CHT\Microsoft.ReportViewer.WinForms.resources.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PhanMem.csproj.AssemblyReference.cache
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.BC.fInBaoCao.resources
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.BillForm.resources
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.ChartForm.resources
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.fBan.resources
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.fBanHang.resources
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.fCapNhatBan.resources
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.fCapNhatDanhMuc.resources
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.fDanhMuc.resources
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.fDoiMK.resources
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.fKhachHang.resources
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.fLogin.resources
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.fMain.resources
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.fNhanVien.resources
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.FormReportDoanhThu.resources
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.FormReportDoUong.resources
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.FormReportHoaDon.resources
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.fSanPham.resources
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.fThemBan.resources
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.fThemDanhMuc.resources
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.fThemNhanVien.resources
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.fThemSanPham.resources
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.FCapNhatSanPham.resources
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.fTroGiup.resources
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.Properties.Resources.resources
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.receipt.resources
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.SalaryForm.resources
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.settlePayment.resources
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PhanMem.csproj.GenerateResource.cache
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PhanMem.csproj.CoreCompileInputs.cache
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.TrustInfo.xml
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.exe.manifest
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.application
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PhanMem.csproj.CopyComplete
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.exe
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.pdb
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\AForge.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\AForge.Video.DirectShow.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\AForge.Video.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\zxing.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\zxing.presentation.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\AForge.xml
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\AForge.Video.xml
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\AForge.Video.DirectShow.xml
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\zxing.xml
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\zxing.presentation.xml
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.fQRcodeScanner.resources
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\OpenCvSharp.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\OpenCvSharp.Extensions.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\System.Buffers.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\System.Drawing.Common.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\System.Memory.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\System.Numerics.Vectors.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\System.ValueTuple.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\OpenCvSharp.xml
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\OpenCvSharp.Extensions.xml
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\System.Buffers.xml
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\System.Drawing.Common.xml
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\System.Memory.xml
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\System.Numerics.Vectors.xml
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\System.ValueTuple.xml
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\dll\x86\OpenCvSharpExtern.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\dll\x86\opencv_videoio_ffmpeg490.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\dll\x64\OpenCvSharpExtern.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\dll\x64\opencv_videoio_ffmpeg490_64.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\OpenCV.Net.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\OpenCvSharp.WpfExtensions.dll
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\OpenCV.Net.xml
+D:\WORK\PBL3-coffee-management\PBL3-coffee-management-vrjvwe\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\OpenCvSharp.WpfExtensions.xml
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\dll\x86\OpenCvSharpExtern.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\dll\x86\opencv_videoio_ffmpeg490.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\dll\x64\OpenCvSharpExtern.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\dll\x64\opencv_videoio_ffmpeg490_64.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\SqlServerTypes\x64\msvcr120.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\SqlServerTypes\x64\SqlServerSpatial140.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\SqlServerTypes\x86\msvcr120.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\SqlServerTypes\x86\SqlServerSpatial140.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\PBL3_QuanLyQuanCafe.exe.config
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\PBL3_QuanLyQuanCafe.exe.manifest
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\PBL3_QuanLyQuanCafe.application
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\PBL3_QuanLyQuanCafe.exe
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\PBL3_QuanLyQuanCafe.pdb
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\AForge.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\AForge.Video.DirectShow.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\AForge.Video.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\CrystalDecisions.Shared.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\FontAwesome.Sharp.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\log4net.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\Microsoft.ReportViewer.Common.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\Microsoft.ReportViewer.DataVisualization.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\Microsoft.ReportViewer.Design.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\Microsoft.ReportViewer.ProcessingObjectModel.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\Microsoft.ReportViewer.WebDesign.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\Microsoft.ReportViewer.WebForms.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\Microsoft.ReportViewer.WinForms.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\Microsoft.SqlServer.Types.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\Newtonsoft.Json.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\OpenCV.Net.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\OpenCvSharp.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\OpenCvSharp.Extensions.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\OpenCvSharp.WpfExtensions.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\QrCodeGenerator.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\QRCoder.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\System.Buffers.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\System.Drawing.Common.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\System.Memory.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\System.Numerics.Vectors.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\System.ValueTuple.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\zxing.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\zxing.presentation.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\EnvDTE.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\stdole.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\AForge.xml
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\AForge.Video.xml
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\AForge.Video.DirectShow.xml
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\log4net.xml
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\Newtonsoft.Json.xml
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\OpenCV.Net.xml
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\OpenCvSharp.xml
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\OpenCvSharp.Extensions.xml
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\OpenCvSharp.WpfExtensions.xml
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\QrCodeGenerator.xml
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\System.Buffers.xml
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\System.Drawing.Common.xml
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\System.Memory.xml
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\System.Numerics.Vectors.xml
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\System.ValueTuple.xml
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\zxing.xml
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\zxing.presentation.xml
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\EnvDTE.xml
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\cs\CrystalDecisions.CrystalReports.Engine.resources.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\da\CrystalDecisions.CrystalReports.Engine.resources.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\de\CrystalDecisions.CrystalReports.Engine.resources.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\en\CrystalDecisions.CrystalReports.Engine.resources.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\es\CrystalDecisions.CrystalReports.Engine.resources.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\fi\CrystalDecisions.CrystalReports.Engine.resources.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\fr\CrystalDecisions.CrystalReports.Engine.resources.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\hu\CrystalDecisions.CrystalReports.Engine.resources.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\it\CrystalDecisions.CrystalReports.Engine.resources.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\ja\CrystalDecisions.CrystalReports.Engine.resources.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\ko\CrystalDecisions.CrystalReports.Engine.resources.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\nb-NO\CrystalDecisions.CrystalReports.Engine.resources.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\nl\CrystalDecisions.CrystalReports.Engine.resources.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\pl\CrystalDecisions.CrystalReports.Engine.resources.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\pt\CrystalDecisions.CrystalReports.Engine.resources.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\ru\CrystalDecisions.CrystalReports.Engine.resources.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\sk\CrystalDecisions.CrystalReports.Engine.resources.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\sv\CrystalDecisions.CrystalReports.Engine.resources.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\th\CrystalDecisions.CrystalReports.Engine.resources.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\tr\CrystalDecisions.CrystalReports.Engine.resources.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\zh-CHS\CrystalDecisions.CrystalReports.Engine.resources.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\zh-CHT\CrystalDecisions.CrystalReports.Engine.resources.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\cs\CrystalDecisions.Shared.resources.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\da\CrystalDecisions.Shared.resources.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\de\CrystalDecisions.Shared.resources.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\en\CrystalDecisions.Shared.resources.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\es\CrystalDecisions.Shared.resources.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\fi\CrystalDecisions.Shared.resources.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\fr\CrystalDecisions.Shared.resources.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\hu\CrystalDecisions.Shared.resources.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\it\CrystalDecisions.Shared.resources.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\ja\CrystalDecisions.Shared.resources.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\ko\CrystalDecisions.Shared.resources.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\nb-NO\CrystalDecisions.Shared.resources.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\nl\CrystalDecisions.Shared.resources.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\pl\CrystalDecisions.Shared.resources.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\pt\CrystalDecisions.Shared.resources.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\ru\CrystalDecisions.Shared.resources.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\sk\CrystalDecisions.Shared.resources.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\sv\CrystalDecisions.Shared.resources.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\th\CrystalDecisions.Shared.resources.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\tr\CrystalDecisions.Shared.resources.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\zh-CHS\CrystalDecisions.Shared.resources.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\zh-CHT\CrystalDecisions.Shared.resources.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\de\Microsoft.ReportViewer.Common.resources.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\es\Microsoft.ReportViewer.Common.resources.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\fr\Microsoft.ReportViewer.Common.resources.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\it\Microsoft.ReportViewer.Common.resources.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\ja\Microsoft.ReportViewer.Common.resources.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\ko\Microsoft.ReportViewer.Common.resources.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\pt\Microsoft.ReportViewer.Common.resources.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\ru\Microsoft.ReportViewer.Common.resources.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\zh-CHS\Microsoft.ReportViewer.Common.resources.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\zh-CHT\Microsoft.ReportViewer.Common.resources.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\de\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\es\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\fr\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\it\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\ja\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\ko\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\pt\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\ru\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\zh-CHS\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\zh-CHT\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\de\Microsoft.ReportViewer.Design.resources.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\es\Microsoft.ReportViewer.Design.resources.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\fr\Microsoft.ReportViewer.Design.resources.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\it\Microsoft.ReportViewer.Design.resources.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\ja\Microsoft.ReportViewer.Design.resources.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\ko\Microsoft.ReportViewer.Design.resources.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\pt\Microsoft.ReportViewer.Design.resources.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\ru\Microsoft.ReportViewer.Design.resources.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\zh-CHS\Microsoft.ReportViewer.Design.resources.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\zh-CHT\Microsoft.ReportViewer.Design.resources.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\de\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\es\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\fr\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\it\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\ja\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\ko\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\pt\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\ru\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\zh-CHS\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\zh-CHT\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\de\Microsoft.ReportViewer.WebForms.resources.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\es\Microsoft.ReportViewer.WebForms.resources.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\fr\Microsoft.ReportViewer.WebForms.resources.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\it\Microsoft.ReportViewer.WebForms.resources.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\ja\Microsoft.ReportViewer.WebForms.resources.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\ko\Microsoft.ReportViewer.WebForms.resources.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\pt\Microsoft.ReportViewer.WebForms.resources.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\ru\Microsoft.ReportViewer.WebForms.resources.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\zh-CHS\Microsoft.ReportViewer.WebForms.resources.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\zh-CHT\Microsoft.ReportViewer.WebForms.resources.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\de\Microsoft.ReportViewer.WinForms.resources.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\es\Microsoft.ReportViewer.WinForms.resources.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\fr\Microsoft.ReportViewer.WinForms.resources.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\it\Microsoft.ReportViewer.WinForms.resources.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\ja\Microsoft.ReportViewer.WinForms.resources.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\ko\Microsoft.ReportViewer.WinForms.resources.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\pt\Microsoft.ReportViewer.WinForms.resources.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\ru\Microsoft.ReportViewer.WinForms.resources.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\zh-CHS\Microsoft.ReportViewer.WinForms.resources.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\bin\Debug\zh-CHT\Microsoft.ReportViewer.WinForms.resources.dll
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PhanMem.csproj.AssemblyReference.cache
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.BC.fInBaoCao.resources
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.BillForm.resources
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.ChartForm.resources
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.fBan.resources
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.fBanHang.resources
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.fCapNhatBan.resources
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.fCapNhatDanhMuc.resources
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.fDanhMuc.resources
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.fDoiMK.resources
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.fKhachHang.resources
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.fLogin.resources
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.fMain.resources
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.fNhanVien.resources
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.FormReportDoanhThu.resources
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.FormReportDoUong.resources
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.FormReportHoaDon.resources
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.fQRcodeScanner.resources
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.fSanPham.resources
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.fThemBan.resources
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.fThemDanhMuc.resources
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.fThemNhanVien.resources
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.fThemSanPham.resources
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.FCapNhatSanPham.resources
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.fTroGiup.resources
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.Properties.Resources.resources
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.receipt.resources
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.SalaryForm.resources
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.settlePayment.resources
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PhanMem.csproj.GenerateResource.cache
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PhanMem.csproj.CoreCompileInputs.cache
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.TrustInfo.xml
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.exe.manifest
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.application
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PhanMem.csproj.CopyComplete
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.exe
+D:\WORK\coffee-management\coffee-management\PBL3-coffee-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.pdb
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\dll\x86\OpenCvSharpExtern.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\dll\x86\opencv_videoio_ffmpeg490.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\dll\x64\OpenCvSharpExtern.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\dll\x64\opencv_videoio_ffmpeg490_64.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\SqlServerTypes\x64\msvcr120.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\SqlServerTypes\x64\SqlServerSpatial140.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\SqlServerTypes\x86\msvcr120.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\SqlServerTypes\x86\SqlServerSpatial140.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\PBL3_QuanLyQuanCafe.exe.config
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\PBL3_QuanLyQuanCafe.exe.manifest
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\PBL3_QuanLyQuanCafe.application
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\PBL3_QuanLyQuanCafe.exe
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\PBL3_QuanLyQuanCafe.pdb
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\AForge.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\AForge.Video.DirectShow.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\AForge.Video.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\CrystalDecisions.Shared.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\FontAwesome.Sharp.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\log4net.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\Microsoft.ReportViewer.Common.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\Microsoft.ReportViewer.DataVisualization.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\Microsoft.ReportViewer.Design.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\Microsoft.ReportViewer.ProcessingObjectModel.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\Microsoft.ReportViewer.WebDesign.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\Microsoft.ReportViewer.WebForms.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\Microsoft.ReportViewer.WinForms.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\Microsoft.SqlServer.Types.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\Newtonsoft.Json.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\OpenCV.Net.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\OpenCvSharp.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\OpenCvSharp.Extensions.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\OpenCvSharp.WpfExtensions.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\QrCodeGenerator.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\QRCoder.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\System.Buffers.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\System.Drawing.Common.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\System.Memory.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\System.Numerics.Vectors.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\System.ValueTuple.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\zxing.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\zxing.presentation.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\EnvDTE.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\stdole.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\AForge.xml
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\AForge.Video.xml
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\AForge.Video.DirectShow.xml
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\log4net.xml
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\Newtonsoft.Json.xml
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\OpenCV.Net.xml
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\OpenCvSharp.xml
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\OpenCvSharp.Extensions.xml
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\OpenCvSharp.WpfExtensions.xml
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\QrCodeGenerator.xml
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\System.Buffers.xml
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\System.Drawing.Common.xml
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\System.Memory.xml
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\System.Numerics.Vectors.xml
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\System.ValueTuple.xml
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\zxing.xml
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\zxing.presentation.xml
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\EnvDTE.xml
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\cs\CrystalDecisions.CrystalReports.Engine.resources.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\da\CrystalDecisions.CrystalReports.Engine.resources.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\de\CrystalDecisions.CrystalReports.Engine.resources.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\en\CrystalDecisions.CrystalReports.Engine.resources.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\es\CrystalDecisions.CrystalReports.Engine.resources.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\fi\CrystalDecisions.CrystalReports.Engine.resources.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\fr\CrystalDecisions.CrystalReports.Engine.resources.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\hu\CrystalDecisions.CrystalReports.Engine.resources.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\it\CrystalDecisions.CrystalReports.Engine.resources.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\ja\CrystalDecisions.CrystalReports.Engine.resources.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\ko\CrystalDecisions.CrystalReports.Engine.resources.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\nb-NO\CrystalDecisions.CrystalReports.Engine.resources.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\nl\CrystalDecisions.CrystalReports.Engine.resources.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\pl\CrystalDecisions.CrystalReports.Engine.resources.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\pt\CrystalDecisions.CrystalReports.Engine.resources.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\ru\CrystalDecisions.CrystalReports.Engine.resources.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\sk\CrystalDecisions.CrystalReports.Engine.resources.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\sv\CrystalDecisions.CrystalReports.Engine.resources.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\th\CrystalDecisions.CrystalReports.Engine.resources.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\tr\CrystalDecisions.CrystalReports.Engine.resources.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\zh-CHS\CrystalDecisions.CrystalReports.Engine.resources.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\zh-CHT\CrystalDecisions.CrystalReports.Engine.resources.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\cs\CrystalDecisions.Shared.resources.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\da\CrystalDecisions.Shared.resources.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\de\CrystalDecisions.Shared.resources.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\en\CrystalDecisions.Shared.resources.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\es\CrystalDecisions.Shared.resources.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\fi\CrystalDecisions.Shared.resources.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\fr\CrystalDecisions.Shared.resources.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\hu\CrystalDecisions.Shared.resources.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\it\CrystalDecisions.Shared.resources.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\ja\CrystalDecisions.Shared.resources.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\ko\CrystalDecisions.Shared.resources.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\nb-NO\CrystalDecisions.Shared.resources.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\nl\CrystalDecisions.Shared.resources.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\pl\CrystalDecisions.Shared.resources.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\pt\CrystalDecisions.Shared.resources.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\ru\CrystalDecisions.Shared.resources.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\sk\CrystalDecisions.Shared.resources.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\sv\CrystalDecisions.Shared.resources.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\th\CrystalDecisions.Shared.resources.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\tr\CrystalDecisions.Shared.resources.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\zh-CHS\CrystalDecisions.Shared.resources.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\zh-CHT\CrystalDecisions.Shared.resources.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\de\Microsoft.ReportViewer.Common.resources.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\es\Microsoft.ReportViewer.Common.resources.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\fr\Microsoft.ReportViewer.Common.resources.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\it\Microsoft.ReportViewer.Common.resources.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\ja\Microsoft.ReportViewer.Common.resources.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\ko\Microsoft.ReportViewer.Common.resources.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\pt\Microsoft.ReportViewer.Common.resources.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\ru\Microsoft.ReportViewer.Common.resources.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\zh-CHS\Microsoft.ReportViewer.Common.resources.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\zh-CHT\Microsoft.ReportViewer.Common.resources.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\de\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\es\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\fr\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\it\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\ja\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\ko\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\pt\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\ru\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\zh-CHS\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\zh-CHT\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\de\Microsoft.ReportViewer.Design.resources.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\es\Microsoft.ReportViewer.Design.resources.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\fr\Microsoft.ReportViewer.Design.resources.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\it\Microsoft.ReportViewer.Design.resources.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\ja\Microsoft.ReportViewer.Design.resources.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\ko\Microsoft.ReportViewer.Design.resources.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\pt\Microsoft.ReportViewer.Design.resources.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\ru\Microsoft.ReportViewer.Design.resources.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\zh-CHS\Microsoft.ReportViewer.Design.resources.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\zh-CHT\Microsoft.ReportViewer.Design.resources.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\de\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\es\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\fr\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\it\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\ja\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\ko\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\pt\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\ru\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\zh-CHS\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\zh-CHT\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\de\Microsoft.ReportViewer.WebForms.resources.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\es\Microsoft.ReportViewer.WebForms.resources.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\fr\Microsoft.ReportViewer.WebForms.resources.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\it\Microsoft.ReportViewer.WebForms.resources.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\ja\Microsoft.ReportViewer.WebForms.resources.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\ko\Microsoft.ReportViewer.WebForms.resources.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\pt\Microsoft.ReportViewer.WebForms.resources.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\ru\Microsoft.ReportViewer.WebForms.resources.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\zh-CHS\Microsoft.ReportViewer.WebForms.resources.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\zh-CHT\Microsoft.ReportViewer.WebForms.resources.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\de\Microsoft.ReportViewer.WinForms.resources.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\es\Microsoft.ReportViewer.WinForms.resources.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\fr\Microsoft.ReportViewer.WinForms.resources.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\it\Microsoft.ReportViewer.WinForms.resources.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\ja\Microsoft.ReportViewer.WinForms.resources.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\ko\Microsoft.ReportViewer.WinForms.resources.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\pt\Microsoft.ReportViewer.WinForms.resources.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\ru\Microsoft.ReportViewer.WinForms.resources.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\zh-CHS\Microsoft.ReportViewer.WinForms.resources.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\zh-CHT\Microsoft.ReportViewer.WinForms.resources.dll
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\obj\Debug\PhanMem.csproj.AssemblyReference.cache
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.BC.fInBaoCao.resources
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.BillForm.resources
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.ChartForm.resources
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.fBan.resources
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.fBanHang.resources
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.fCapNhatBan.resources
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.fCapNhatDanhMuc.resources
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.fDanhMuc.resources
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.fDoiMK.resources
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.fKhachHang.resources
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.fLogin.resources
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.fMain.resources
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.fNhanVien.resources
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.FormReportDoanhThu.resources
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.FormReportDoUong.resources
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.FormReportHoaDon.resources
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.fQRcodeScanner.resources
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.fSanPham.resources
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.fThemBan.resources
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.fThemDanhMuc.resources
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.fThemNhanVien.resources
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.fThemSanPham.resources
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.FCapNhatSanPham.resources
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.fTroGiup.resources
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.Properties.Resources.resources
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.receipt.resources
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.SalaryForm.resources
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.settlePayment.resources
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\obj\Debug\PhanMem.csproj.GenerateResource.cache
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\obj\Debug\PhanMem.csproj.CoreCompileInputs.cache
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.TrustInfo.xml
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.exe.manifest
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.application
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\obj\Debug\PhanMem.csproj.CopyComplete
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.exe
+D:\WORK\QLNhaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.pdb
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\dll\x86\OpenCvSharpExtern.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\dll\x86\opencv_videoio_ffmpeg490.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\dll\x64\OpenCvSharpExtern.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\dll\x64\opencv_videoio_ffmpeg490_64.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\SqlServerTypes\x64\msvcr120.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\SqlServerTypes\x64\SqlServerSpatial140.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\SqlServerTypes\x86\msvcr120.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\SqlServerTypes\x86\SqlServerSpatial140.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\PBL3_QuanLyQuanCafe.exe.config
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\PBL3_QuanLyQuanCafe.exe.manifest
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\PBL3_QuanLyQuanCafe.application
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\PBL3_QuanLyQuanCafe.exe
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\PBL3_QuanLyQuanCafe.pdb
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\AForge.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\AForge.Video.DirectShow.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\AForge.Video.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\CrystalDecisions.Shared.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\FontAwesome.Sharp.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\log4net.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\Microsoft.ReportViewer.Common.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\Microsoft.ReportViewer.DataVisualization.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\Microsoft.ReportViewer.Design.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\Microsoft.ReportViewer.ProcessingObjectModel.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\Microsoft.ReportViewer.WebDesign.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\Microsoft.ReportViewer.WebForms.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\Microsoft.ReportViewer.WinForms.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\Microsoft.SqlServer.Types.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\Newtonsoft.Json.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\OpenCV.Net.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\OpenCvSharp.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\OpenCvSharp.Extensions.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\OpenCvSharp.WpfExtensions.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\QrCodeGenerator.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\QRCoder.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\System.Buffers.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\System.Drawing.Common.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\System.Memory.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\System.Numerics.Vectors.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\System.ValueTuple.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\zxing.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\zxing.presentation.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\EnvDTE.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\stdole.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\AForge.xml
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\AForge.Video.xml
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\AForge.Video.DirectShow.xml
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\log4net.xml
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\Newtonsoft.Json.xml
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\OpenCV.Net.xml
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\OpenCvSharp.xml
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\OpenCvSharp.Extensions.xml
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\OpenCvSharp.WpfExtensions.xml
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\QrCodeGenerator.xml
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\System.Buffers.xml
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\System.Drawing.Common.xml
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\System.Memory.xml
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\System.Numerics.Vectors.xml
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\System.ValueTuple.xml
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\zxing.xml
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\zxing.presentation.xml
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\EnvDTE.xml
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\cs\CrystalDecisions.CrystalReports.Engine.resources.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\da\CrystalDecisions.CrystalReports.Engine.resources.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\de\CrystalDecisions.CrystalReports.Engine.resources.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\en\CrystalDecisions.CrystalReports.Engine.resources.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\es\CrystalDecisions.CrystalReports.Engine.resources.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\fi\CrystalDecisions.CrystalReports.Engine.resources.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\fr\CrystalDecisions.CrystalReports.Engine.resources.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\hu\CrystalDecisions.CrystalReports.Engine.resources.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\it\CrystalDecisions.CrystalReports.Engine.resources.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\ja\CrystalDecisions.CrystalReports.Engine.resources.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\ko\CrystalDecisions.CrystalReports.Engine.resources.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\nb-NO\CrystalDecisions.CrystalReports.Engine.resources.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\nl\CrystalDecisions.CrystalReports.Engine.resources.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\pl\CrystalDecisions.CrystalReports.Engine.resources.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\pt\CrystalDecisions.CrystalReports.Engine.resources.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\ru\CrystalDecisions.CrystalReports.Engine.resources.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\sk\CrystalDecisions.CrystalReports.Engine.resources.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\sv\CrystalDecisions.CrystalReports.Engine.resources.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\th\CrystalDecisions.CrystalReports.Engine.resources.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\tr\CrystalDecisions.CrystalReports.Engine.resources.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\zh-CHS\CrystalDecisions.CrystalReports.Engine.resources.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\zh-CHT\CrystalDecisions.CrystalReports.Engine.resources.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\cs\CrystalDecisions.Shared.resources.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\da\CrystalDecisions.Shared.resources.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\de\CrystalDecisions.Shared.resources.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\en\CrystalDecisions.Shared.resources.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\es\CrystalDecisions.Shared.resources.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\fi\CrystalDecisions.Shared.resources.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\fr\CrystalDecisions.Shared.resources.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\hu\CrystalDecisions.Shared.resources.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\it\CrystalDecisions.Shared.resources.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\ja\CrystalDecisions.Shared.resources.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\ko\CrystalDecisions.Shared.resources.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\nb-NO\CrystalDecisions.Shared.resources.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\nl\CrystalDecisions.Shared.resources.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\pl\CrystalDecisions.Shared.resources.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\pt\CrystalDecisions.Shared.resources.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\ru\CrystalDecisions.Shared.resources.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\sk\CrystalDecisions.Shared.resources.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\sv\CrystalDecisions.Shared.resources.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\th\CrystalDecisions.Shared.resources.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\tr\CrystalDecisions.Shared.resources.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\zh-CHS\CrystalDecisions.Shared.resources.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\zh-CHT\CrystalDecisions.Shared.resources.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\de\Microsoft.ReportViewer.Common.resources.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\es\Microsoft.ReportViewer.Common.resources.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\fr\Microsoft.ReportViewer.Common.resources.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\it\Microsoft.ReportViewer.Common.resources.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\ja\Microsoft.ReportViewer.Common.resources.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\ko\Microsoft.ReportViewer.Common.resources.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\pt\Microsoft.ReportViewer.Common.resources.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\ru\Microsoft.ReportViewer.Common.resources.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\zh-CHS\Microsoft.ReportViewer.Common.resources.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\zh-CHT\Microsoft.ReportViewer.Common.resources.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\de\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\es\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\fr\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\it\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\ja\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\ko\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\pt\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\ru\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\zh-CHS\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\zh-CHT\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\de\Microsoft.ReportViewer.Design.resources.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\es\Microsoft.ReportViewer.Design.resources.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\fr\Microsoft.ReportViewer.Design.resources.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\it\Microsoft.ReportViewer.Design.resources.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\ja\Microsoft.ReportViewer.Design.resources.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\ko\Microsoft.ReportViewer.Design.resources.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\pt\Microsoft.ReportViewer.Design.resources.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\ru\Microsoft.ReportViewer.Design.resources.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\zh-CHS\Microsoft.ReportViewer.Design.resources.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\zh-CHT\Microsoft.ReportViewer.Design.resources.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\de\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\es\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\fr\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\it\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\ja\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\ko\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\pt\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\ru\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\zh-CHS\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\zh-CHT\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\de\Microsoft.ReportViewer.WebForms.resources.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\es\Microsoft.ReportViewer.WebForms.resources.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\fr\Microsoft.ReportViewer.WebForms.resources.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\it\Microsoft.ReportViewer.WebForms.resources.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\ja\Microsoft.ReportViewer.WebForms.resources.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\ko\Microsoft.ReportViewer.WebForms.resources.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\pt\Microsoft.ReportViewer.WebForms.resources.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\ru\Microsoft.ReportViewer.WebForms.resources.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\zh-CHS\Microsoft.ReportViewer.WebForms.resources.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\zh-CHT\Microsoft.ReportViewer.WebForms.resources.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\de\Microsoft.ReportViewer.WinForms.resources.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\es\Microsoft.ReportViewer.WinForms.resources.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\fr\Microsoft.ReportViewer.WinForms.resources.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\it\Microsoft.ReportViewer.WinForms.resources.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\ja\Microsoft.ReportViewer.WinForms.resources.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\ko\Microsoft.ReportViewer.WinForms.resources.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\pt\Microsoft.ReportViewer.WinForms.resources.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\ru\Microsoft.ReportViewer.WinForms.resources.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\zh-CHS\Microsoft.ReportViewer.WinForms.resources.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\zh-CHT\Microsoft.ReportViewer.WinForms.resources.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\obj\Debug\PhanMem.csproj.AssemblyReference.cache
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.BC.fInBaoCao.resources
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.BillForm.resources
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.ChartForm.resources
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.fAlert.resources
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.fBan.resources
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.fBanHang.resources
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.fCapNhatBan.resources
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.fCapNhatDanhMuc.resources
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.fDanhMuc.resources
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.fDoiMK.resources
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.fKhachHang.resources
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.fLogin.resources
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.fMain.resources
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.fNhanVien.resources
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.fNotification.resources
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.FormReportDoanhThu.resources
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.FormReportDoUong.resources
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.FormReportHoaDon.resources
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.fQRcodeScanner.resources
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.fSanPham.resources
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.fThemBan.resources
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.fThemDanhMuc.resources
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.fThemNhanVien.resources
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.fThemSanPham.resources
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.FCapNhatSanPham.resources
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.fTroGiup.resources
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.Properties.Resources.resources
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.receipt.resources
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.SalaryForm.resources
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.settlePayment.resources
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\obj\Debug\PhanMem.csproj.GenerateResource.cache
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\obj\Debug\PhanMem.csproj.CoreCompileInputs.cache
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.TrustInfo.xml
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.exe.manifest
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.application
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\obj\Debug\PhanMem.csproj.CopyComplete
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.exe
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.pdb
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.fQROrder.resources
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\Microsoft.AspNet.SignalR.Core.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\Microsoft.AspNet.SignalR.SystemWeb.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\Microsoft.Owin.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\Microsoft.Owin.Host.SystemWeb.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\Microsoft.Owin.Security.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\Owin.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\Microsoft.AspNet.SignalR.Core.pdb
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\Microsoft.AspNet.SignalR.Core.xml
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\Microsoft.AspNet.SignalR.SystemWeb.pdb
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\Microsoft.AspNet.SignalR.SystemWeb.xml
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\Microsoft.Owin.xml
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\Microsoft.Owin.Host.SystemWeb.xml
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\Microsoft.Owin.Security.xml
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\RestSharp.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\System.Text.Encodings.Web.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\System.Text.Json.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\System.Threading.Tasks.Extensions.dll
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\RestSharp.xml
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\System.Text.Encodings.Web.xml
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\System.Text.Json.xml
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\System.Threading.Tasks.Extensions.xml
+D:\WORK\QLNhaHang( Winform)\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.finfoPayQR.resources
