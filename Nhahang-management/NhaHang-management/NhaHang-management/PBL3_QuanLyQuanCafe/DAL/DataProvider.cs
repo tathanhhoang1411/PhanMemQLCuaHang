@@ -46,16 +46,7 @@ namespace PBL3_QuanLyQuanCafe.DAL
             SqlDataAdapter adapter = new SqlDataAdapter(sqlcom);
             DataTable table = new DataTable();
             adapter.Fill(table);
-            //SqlDependency.Start(strconnection);
-            //SqlDependency dependency = new SqlDependency(sqlcom);
-            //dependency.OnChange += Dependency_OnChange;
             return table;
-        }
-        private void Dependency_OnChange(object sender, SqlNotificationEventArgs e)
-        {
-            //// Cập nhật dữ liệu trong Winform ứng dụng
-            //fAlert fAlert = new fAlert();
-            //fAlert.showAlert("Success", fAlert.enmType.Success);
         }
         public DataTable ExecuteQuery(string query, object[] parameter = null)
         {
