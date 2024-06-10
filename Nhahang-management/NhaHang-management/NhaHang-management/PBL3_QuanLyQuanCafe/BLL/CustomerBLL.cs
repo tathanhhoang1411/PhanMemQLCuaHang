@@ -24,11 +24,15 @@ namespace PBL3_QuanLyQuanCafe.BLL
         }
 
         private CustomerBLL() { }
-
-       /* public DataTable GetCustomerBySearch(string temp)
+        public DataTable GetChangedCustomers(int lastSyncVersion)
         {
-            return CustomerDAL.Instance.GetCustomerBySearch(temp);
-        }*/
+            return CustomerDAL.Instance.GetChangedCustomers(lastSyncVersion);
+        }
+
+        /* public DataTable GetCustomerBySearch(string temp)
+         {
+             return CustomerDAL.Instance.GetCustomerBySearch(temp);
+         }*/
 
         public DataTable GetListCustomer()
         {

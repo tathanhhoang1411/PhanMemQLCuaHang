@@ -59,37 +59,45 @@ namespace PBL3_QuanLyQuanCafe
         }
         public void MakeQR(double payQR)
         {
-            //"accountNo": STK,
-            //"accountName": "",
-            //"acqId": 970415,
-            //"amount": 79000,
-            //"addInfo": "Ung Ho Quy Vac Xin",
-            //"format": "text",
-            //"template": "compact"
-            var apiRequest = new ApiRequest();
-            apiRequest.acqId = Convert.ToInt32(cb_nganhang.SelectedValue.ToString());
-            apiRequest.accountNo = long.Parse(txtSTK.Text);
-            apiRequest.accountName = txtTenTaiKhoan.Text;
-            apiRequest.amount = Convert.ToInt32(payQR.ToString());
-            apiRequest.format = "text";
-            apiRequest.template = cb_template.Text;
-            var jsonRequest = JsonConvert.SerializeObject(apiRequest);
-            // use restsharp for request api.
-            var client = new RestClient("https://api.vietqr.io/v2/generate");
-            var request = new RestRequest();
+            try
+            {
+                //"accountNo": STK,
+                //"accountName": "",
+                //"acqId": 970415,
+                //"amount": 79000,
+                //"addInfo": "Ung Ho Quy Vac Xin",
+                //"format": "text",
+                //"template": "compact"
+                var apiRequest = new ApiRequest();
+                apiRequest.acqId = Convert.ToInt32(cb_nganhang.SelectedValue.ToString());
+                apiRequest.accountNo = long.Parse(txtSTK.Text);
+                apiRequest.accountName = txtTenTaiKhoan.Text;
+                apiRequest.amount = Convert.ToInt32(payQR.ToString());
+                apiRequest.format = "text";
+                apiRequest.template = cb_template.Text;
+                var jsonRequest = JsonConvert.SerializeObject(apiRequest);
+                // use restsharp for request api.
+                var client = new RestClient("https://api.vietqr.io/v2/generate");
+                var request = new RestRequest();
 
-            request.Method = Method.Post;
-            request.AddHeader("Accept", "application/json");
+                request.Method = Method.Post;
+                request.AddHeader("Accept", "application/json");
 
-            request.AddParameter("application/json", jsonRequest, ParameterType.RequestBody);
+                request.AddParameter("application/json", jsonRequest, ParameterType.RequestBody);
 
-            var response = client.Execute(request);
-            var content = response.Content;
-            var dataResult = JsonConvert.DeserializeObject<ApiResponse>(content);
+                var response = client.Execute(request);
+                var content = response.Content;
+                var dataResult = JsonConvert.DeserializeObject<ApiResponse>(content);
 
 
-            var image = Base64ToImage(dataResult.data.qrDataURL.Replace("data:image/png;base64,", ""));
-            pictureBox1.Image = image;
+                try { var image = Base64ToImage(dataResult.data.qrDataURL.Replace("data:image/png;base64,", "")); pictureBox1.Image = image; }
+                catch(Exception ex) { MessageBox.Show(ex.Message.ToString()); }
+                
+            }
+            catch(Exception ex)
+            {
+                MessageBox.Show(ex.Message.ToString());
+            }
         }
     }
 }

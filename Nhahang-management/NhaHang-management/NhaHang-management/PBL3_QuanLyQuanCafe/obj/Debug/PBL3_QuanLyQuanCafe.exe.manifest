@@ -1674,14 +1674,14 @@
     </dependentAssembly>
   </dependency>
   <dependency>
-    <dependentAssembly dependencyType="install" allowDelayedBinding="true" codebase="PBL3_QuanLyQuanCafe.exe" size="4640720">
+    <dependentAssembly dependencyType="install" allowDelayedBinding="true" codebase="PBL3_QuanLyQuanCafe.exe" size="4645328">
       <assemblyIdentity name="PBL3_QuanLyQuanCafe" version="1.0.0.0" language="neutral" processorArchitecture="msil" />
       <hash>
         <dsig:Transforms>
           <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
         </dsig:Transforms>
         <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-        <dsig:DigestValue>7T0nByFoTp4oWtxW8KaxeZ3ahN5uTCaXce/K+cXffAA=</dsig:DigestValue>
+        <dsig:DigestValue>l3HpyfOLQbxhdXgtKZ1Iaz/rIFRihqifyqawHxQIGds=</dsig:DigestValue>
       </hash>
     </dependentAssembly>
   </dependency>
@@ -1910,13 +1910,13 @@
       <dsig:DigestValue>rZrayd9RHNAyj80M3hKLN/L2PFKQMYprDlGiYNTddbU=</dsig:DigestValue>
     </hash>
   </file>
-  <file name="PBL3_QuanLyQuanCafe.exe.config" size="804">
+  <file name="PBL3_QuanLyQuanCafe.exe.config" size="884">
     <hash>
       <dsig:Transforms>
         <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>HB+uYGkiAAnpb4Y3MaHzNiWOqUJEOsaJ0LhokL2C4ZU=</dsig:DigestValue>
+      <dsig:DigestValue>YrVmiFTyE1KhKUkmgvWMvaE386KwuxaxJGg0ypwyWmA=</dsig:DigestValue>
     </hash>
   </file>
   <file name="Resources\error.png" size="738">
