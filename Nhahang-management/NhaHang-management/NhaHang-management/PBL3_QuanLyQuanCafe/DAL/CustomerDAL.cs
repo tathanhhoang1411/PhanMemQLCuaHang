@@ -2,6 +2,7 @@
 using System;
 using System.Collections.Generic;
 using System.Data;
+using System.Data.SqlClient;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
@@ -30,6 +31,26 @@ namespace PBL3_QuanLyQuanCafe.DAL
             string sql = "SELECT * FROM dbo.Customers";
             DataTable table = DataProvider.Instance.ExcuteQuery(sql);
             return table;
+        }
+        public DataTable GetChangedCustomers(int lastSyncVersion)
+        {
+            string query = @"
+                DECLARE @lastSyncVersion bigint = 0;
+                SELECT CT.SYS_CHANGE_VERSION, CT.SYS_CHANGE_OPERATION, C.*
+                FROM CHANGETABLE(CHANGES dbo.Customers, @lastSyncVersion) AS CT
+                INNER JOIN dbo.Customers AS C
+                ON C.id = CT.id";
+            using (SqlConnection connection = new SqlConnection(DataProvider.strconnection))
+            {
+                using (SqlCommand command = new SqlCommand(query, connection))
+                {
+                    connection.Open();
+                    SqlDataAdapter adapter = new SqlDataAdapter(command);
+                    DataTable table = new DataTable();
+                    adapter.Fill(table);
+                    return table;
+                }
+            }
         }
         public DataTable GetListCustomerActive()
         {
