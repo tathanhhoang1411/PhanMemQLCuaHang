@@ -15,7 +15,7 @@ namespace PBL3_QuanLyQuanCafe
 {
     public partial class fQROrder : Form
     {
-        public string m_connect = @"Data Source =TATHANHHOANG\MSSQLSERVER04; Database = Notifi; Integrated Security = True";
+        public string m_connect = @"Data Source =TATHANHHOANG\MSSQLSERVER06; Database = QLCF; Integrated Security = True";
         SqlConnection con = null;
         public delegate void NewHome();
         public event NewHome OnNewHome;
@@ -24,17 +24,24 @@ namespace PBL3_QuanLyQuanCafe
             InitializeComponent();
             try
             {
-                SqlClientPermission ss = new SqlClientPermission(System.Security.Permissions.PermissionState.Unrestricted);
-                ss.Demand();
-            }
-            catch (Exception)
-            {
+                try
+                {
+                    SqlClientPermission ss = new SqlClientPermission(System.Security.Permissions.PermissionState.Unrestricted);
+                    ss.Demand();
+                }
+                catch (Exception)
+                {
 
-                throw;
+                    throw;
+                }
+                SqlDependency.Stop(m_connect);
+                SqlDependency.Start(m_connect);
+                con = new SqlConnection(m_connect);
+            } 
+            catch(Exception)
+            {
             }
-            SqlDependency.Stop(m_connect);
-            SqlDependency.Start(m_connect);
-            con = new SqlConnection(m_connect);
+
         }
 
 
@@ -59,7 +66,7 @@ namespace PBL3_QuanLyQuanCafe
         {
             //
             //dgvCustomer.Rows.Clear();
-            //DataTable table = CustomerBLL.Instance.GetListCustomer();
+            DataTable table = CustomerBLL.Instance.GetListCustomer();
 
             //// Lọc các dòng có giá trị "is_deleted" là false
             //if (table.Columns.Contains("is_deleted"))

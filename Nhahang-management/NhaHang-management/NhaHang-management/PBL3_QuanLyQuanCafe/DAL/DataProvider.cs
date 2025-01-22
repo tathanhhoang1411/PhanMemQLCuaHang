@@ -22,12 +22,11 @@ namespace PBL3_QuanLyQuanCafe.DAL
             private set => instance = value; 
         }
         private DataProvider() { }
-        public static string strconnection = @"Data Source =TATHANHHOANG\MSSQLSERVER04; Database = QLCF; Integrated Security = True";
+        public static string strconnection = @"Data Source =TATHANHHOANG\MSSQLSERVER06; Database = QLCF; Integrated Security = True";
         public DataTable ExcuteQuery(string query, object[] parameter = null)
         {
             SqlConnection con = new SqlConnection(strconnection);
             SqlCommand sqlcom = new SqlCommand();
-            sqlcom.Notification = null;
             sqlcom.CommandType = CommandType.Text;
             sqlcom.CommandText = query;
             sqlcom.Connection = con;

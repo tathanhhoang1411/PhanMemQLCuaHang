@@ -96,8 +96,6 @@ namespace PBL3_QuanLyQuanCafe
 
         private void buttonLogin_Click(object sender, EventArgs e)
         {
-            txtUsername.Text = "adminhoang";
-            txtPassword.Text = "admin";
             string username = txtUsername.Text.Trim();
             string password = txtPassword.Text;
             if (username == "Username")

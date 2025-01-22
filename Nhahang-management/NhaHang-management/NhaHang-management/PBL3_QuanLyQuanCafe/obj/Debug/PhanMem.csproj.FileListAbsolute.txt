@@ -1329,7 +1329,6 @@ D:\WORK\PhanMemQLCuaHang\Nhahang-management\NhaHang-management\NhaHang-managemen
 D:\WORK\PhanMemQLCuaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\System.ValueTuple.xml
 D:\WORK\PhanMemQLCuaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\zxing.xml
 D:\WORK\PhanMemQLCuaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\zxing.presentation.xml
-D:\WORK\PhanMemQLCuaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\EnvDTE.xml
 D:\WORK\PhanMemQLCuaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\cs\CrystalDecisions.CrystalReports.Engine.resources.dll
 D:\WORK\PhanMemQLCuaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\da\CrystalDecisions.CrystalReports.Engine.resources.dll
 D:\WORK\PhanMemQLCuaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\de\CrystalDecisions.CrystalReports.Engine.resources.dll
@@ -1472,6 +1471,13 @@ D:\WORK\PhanMemQLCuaHang\Nhahang-management\NhaHang-management\NhaHang-managemen
 D:\WORK\PhanMemQLCuaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.TrustInfo.xml
 D:\WORK\PhanMemQLCuaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.exe.manifest
 D:\WORK\PhanMemQLCuaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.application
-D:\WORK\PhanMemQLCuaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\obj\Debug\PhanMem.csproj.CopyComplete
 D:\WORK\PhanMemQLCuaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.exe
 D:\WORK\PhanMemQLCuaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\obj\Debug\PBL3_QuanLyQuanCafe.pdb
+D:\WORK\PhanMemQLCuaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\obj\Debug\PhanMem.csproj.Up2Date
+D:\WORK\PhanMemQLCuaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\ShockwaveFlashObjects.dll
+D:\WORK\PhanMemQLCuaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\Microsoft.VisualStudio.Shell.Interop.dll
+D:\WORK\PhanMemQLCuaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\Microsoft.VisualStudio.Shell.Interop.8.0.dll
+D:\WORK\PhanMemQLCuaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\Microsoft.VisualStudio.OLE.Interop.dll
+D:\WORK\PhanMemQLCuaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\Microsoft.VisualStudio.TextManager.Interop.dll
+D:\WORK\PhanMemQLCuaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\Microsoft.VisualStudio.TextManager.Interop.8.0.dll
+D:\WORK\PhanMemQLCuaHang\Nhahang-management\NhaHang-management\NhaHang-management\PBL3_QuanLyQuanCafe\bin\Debug\Microsoft.MSXML.dll

@@ -23,7 +23,6 @@ namespace PBL3_QuanLyQuanCafe
             lastSyncVersion = int.Parse(ConfigurationManager.AppSettings["LastSyncVersion"]);
             InitializeComponent();
             LoadDatagrid();
-            CheckForChanges();
 
             //comboBoxDanhMuc.SelectedIndex = 0;
         }
@@ -34,35 +33,7 @@ namespace PBL3_QuanLyQuanCafe
             config.Save(ConfigurationSaveMode.Modified);
             ConfigurationManager.RefreshSection("appSettings");
         }
-        private void CheckForChanges()
-        {
-            DataTable changes = CustomerBLL.Instance.GetChangedCustomers(lastSyncVersion);
-
-            foreach (DataRow row in changes.Rows)
-            {
-                string changeType = row["SYS_CHANGE_OPERATION"].ToString();
-                string customerId = row["id"].ToString();
-
-                if (changeType == "I")
-                {
-                    // Handle Insert
-                }
-                else if (changeType == "U")
-                {
-                    // Handle Update
-                }
-                else if (changeType == "D")
-                {
-                    // Handle Delete
-                }
-            }
-            if (changes.Rows.Count > 0)
-            {
-                int highestVersion = changes.AsEnumerable().Max(row => Convert.ToInt32(row["SYS_CHANGE_VERSION"]));
-                lastSyncVersion = highestVersion;
-                SaveLastSyncVersion(highestVersion);
-            }
-        }
+        
 
             public void LoadDatagrid()
         {
